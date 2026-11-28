@@ -466,7 +466,49 @@ body{
 
 }
 
-@media (min-width:700px){
+
+.game_display{
+    display: block;
+    position: relative;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 13px;
+    color:rgb(124, 124, 126);
+    border: 1px solid rgb(57, 59, 61);
+    background-color:rgb(39, 41, 44) ;
+    width: 1fr;
+    height: 300px;
+    overflow: hidden;
+
+
+
+}
+
+.chibi_btn{
+    display: flex;
+    height: 30px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border-radius: 10px;
+    background-color: #007bff;
+}
+
+.chibi{
+    background-color: transparent;
+    height: 100px;
+    position: absolute;
+    top:0;
+    left:0;
+    margin:0;
+    transition:opacity 0.3s ease;
+}
+
+.chibi.remove{
+    opacity: 0;
+}
+
+@media (min-width:800px){
     main{
         margin-top:50px;
         margin-bottom:50px;

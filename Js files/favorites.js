@@ -13,8 +13,11 @@ const table = [
     ["Di na Muli","Audio/Di Na Muli (Official) - The Itchyworms.mp3","itchyworms"],
     ["Color your night","Audio/Color Your Night.mp3","Someone"],
     ["Signal feat Such","Audio/Signal (feat. Such).mp3","rejection"],
-    [],
-    [],
+    ["SUPADOPA","Audio/아야츠노 유니 ( Ayatsuno Yuni ) ‘SUPADOPA’ Music Video.mp3","Ayatsuni yuni"],
+    ["Hysterical Night","Audio/ヒステリックナイトガール -Awakening- (feat. Such).mp3","PSYQUI"],
+    ["Ophelia","Audio/The Lumineers - Ophelia (Official Music Video).mp3","The Lumineers"],
+    ["Cross Over","Audio/Cross†Over (feat. LyuU).mp3","Hyun"],
+    
 ]
 for (let i = 0;i < table.length;i++ )
 {

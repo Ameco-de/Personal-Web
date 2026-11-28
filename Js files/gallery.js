@@ -2,12 +2,7 @@
 
 
 
-
-
-
-
-
-let len = 13;
+let len = 33;
 let i = Random(0,len);
 const random = [];
 while (random.length < len)

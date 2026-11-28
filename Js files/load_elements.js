@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-	fetch('/Elements/navbar.html')
+	fetch('./Elements/navbar.html')
 		.then(response => {
 			if (!response.ok) throw new Error('Navbar failed to load');
 			return response.text();
@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
-	fetch('/Elements/midbar.html')
+	fetch('./Elements/midbar.html')
 		.then(response => {
 			if (!response.ok) throw new Error('Navbar failed to load');
 			return response.text();
@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
-	fetch('/Elements/banner.html')
+	fetch('./Elements/banner.html')
 		.then(response => {
 			if (!response.ok) throw new Error('Navbar failed to load');
 			return response.text();

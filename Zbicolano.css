@@ -58,6 +58,7 @@ p{
 }
 
 .navbar a {
+    text-decoration: none;
     font-size: 11px;
     display: block;
     padding: 10px;
@@ -506,6 +507,24 @@ body{
 
 .chibi.remove{
     opacity: 0;
+}
+
+.profile{
+    overflow: hidden;
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+}
+
+.profile img{
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.contents .profile {
+  grid-column: 1 / -1;   
+  justify-self: center;  
 }
 
 @media (min-width:800px){

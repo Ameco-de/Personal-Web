@@ -530,6 +530,7 @@ body{
 
 
 .accounts{
+    visibility: hidden;
     display: flex;
     align-content: center;
     
@@ -541,7 +542,7 @@ body{
     transform: translateY(-500px);
     color:rgb(124, 124, 126);
     opacity: 0;
-    transition: transform 0.4s ease,opacity 0.3s ease;
+    transition: transform 0.4s ease,opacity 0.3s ease ,visibility 0.3s ease;
 }
 
 .accounts a{
@@ -562,7 +563,7 @@ body{
 }
 
 .accounts a:hover{
-    border:2px solid #007bff;;
+    border:2px solid #007bff;
 }
 .accounts img{
     background-color: transparent;
@@ -576,6 +577,7 @@ body{
 
 }
 .accounts.drop{
+    visibility:visible;
     transform: translateY(0px);
     opacity: 0.98;
 }

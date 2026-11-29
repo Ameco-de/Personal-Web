@@ -38,7 +38,7 @@ function GenerateChibi() {
 	const display = document.getElementById("display");
 	const chibi = document.createElement('img');
 	const rand = Math.floor(Math.random() * Assets.length)
-	chibi.src = `../Assets/chibis/${Assets[rand]}.png`;
+	chibi.src = `Assets/chibis/${Assets[rand]}.png`;
 	chibi.className = "chibi";
 	
 	const w = 100;
@@ -89,7 +89,7 @@ function GenerateChibi() {
 		chibi.addEventListener("animationend", () => {
 			chibi.remove();
 		},{once:true});
-	}, 3000);
+	}, 1000);
 
 }
 

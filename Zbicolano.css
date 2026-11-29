@@ -62,7 +62,8 @@ p{
     text-decoration: none;
     font-size: 11px;
     display: block;
-    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     color:rgb(188, 189, 189);
     margin-top: 14px;
     height: 22px;
@@ -254,7 +255,7 @@ body{
 
 .music {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
     gap: clamp(16px, 2.5vw, 32px);
 }
 
@@ -444,8 +445,7 @@ body{
 }
 
 .gallery div{
-    width: 200px;
-    height: 200px;
+    height: 140px;
     border-radius: 10px;
     overflow: hidden;
     display: flex;
@@ -533,9 +533,8 @@ body{
     visibility: hidden;
     display: flex;
     align-content: center;
-    
+    gap:0px;
     flex-wrap: wrap;
-    
     width: 100%;
     height: auto;
     position: absolute;
@@ -548,13 +547,13 @@ body{
 .accounts a{
     color:rgb(124, 124, 126);
     text-decoration: none;
-    margin: 20px;
+    margin:10px;
     padding-left: 20px;
     gap:20px;
     align-items: center;
     display: flex;
     flex-grow: 1;
-    width: 300px;
+    width: 200px;
     background-color:transparent;
     height: 70px;
     border:2px solid transparent;
@@ -567,11 +566,11 @@ body{
 }
 .accounts img{
     background-color: transparent;
-    height: 50px;
+    height: 40px;
 }
 
 .accounts p{
-    font-size: 15px;
+    font-size: 14px;
     font-weight: bolder;
     color: white;
 
@@ -581,7 +580,7 @@ body{
     transform: translateY(0px);
     opacity: 0.98;
 }
-@media (min-width:800px){
+@media (min-width:900px){
     main{
         margin-top:50px;
         margin-bottom:50px;
@@ -593,6 +592,12 @@ body{
     padding-right:20% ;
     padding-left:20% ;
     }
+
+    .accounts a{
+        width: 400px;
+    }
+
+
 
     
 

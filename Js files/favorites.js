@@ -10,7 +10,7 @@ function playsound (sound){
 
 const table = [
     ["HELP","Audio/HELP!!  - Kobo Kanaeru.mp3","Kobo karaneu"],
-    ["Di na Muli","Audio/Di Na Muli (Official) - The Itchyworms.mp3","itchyworms"],
+    ["Di Na Muli","Audio/Di Na Muli (Official) - The Itchyworms.mp3","itchyworms"],
     ["Color your night","Audio/Color Your Night.mp3","Someone"],
     ["Signal feat Such","Audio/Signal (feat. Such).mp3","rejection"],
     ["SUPADOPA","Audio/아야츠노 유니 ( Ayatsuno Yuni ) ‘SUPADOPA’ Music Video.mp3","Ayatsuni yuni"],

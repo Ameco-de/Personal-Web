@@ -2,7 +2,7 @@ window.global = {
     bannerpos: 2,
 }
 
-
+let dropdown = false;
 function nextbanner(){
      const img = document.getElementById("img");
     img.classList.add('transition');
@@ -16,3 +16,20 @@ setInterval(() => {
     nextbanner();
 }, 1500);
 
+function DropDown(){
+    const ui = document.getElementById("accounts");
+    const text = document.getElementById("arrow");
+    if (dropdown == false)
+    {
+        
+        text.textContent = "ACCOUNTS /\\";
+        ui.classList.add("drop");
+        dropdown = true;
+    }
+    else{
+        text.textContent = "ACCOUNTS \\/";
+        ui.classList.remove("drop");
+        dropdown = false;
+    }
+   
+}

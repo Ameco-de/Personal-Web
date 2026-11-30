@@ -8,8 +8,14 @@ function nextbanner(){
     img.classList.add('transition');
     if (!img) return;
     img.src = `Assets/banners/banner${window.global.bannerpos}.jpg`;
-    if (window.global.bannerpos < 9) { window.global.bannerpos++; }
-    else { window.global.bannerpos = 1; } 
+    img.onerror = function () {
+    window.global.bannerpos = 0 + Random(1,3);
+    img.src = `Assets/banners/banner${window.global.bannerpos}.jpg`; 
+    img.onerror = null; 
+    };
+    window.global.bannerpos = Random(1,24);
+
+    
 }
 
 setInterval(() => {
@@ -32,4 +38,10 @@ function DropDown(){
         dropdown = false;
     }
    
+}
+
+function Random(min, max) {
+  const low = Math.ceil(min);
+  const high = Math.floor(max);
+  return Math.floor(Math.random() * (high - low + 1)) + low;
 }

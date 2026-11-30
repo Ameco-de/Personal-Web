@@ -49,12 +49,13 @@ document.addEventListener("DOMContentLoaded", () => {
 document.addEventListener("DOMContentLoaded", () => {
 	fetch('./Elements/footer.html')
 		.then(response => {
-			if (!response.ok) throw new Error('Navbar failed to load');
+			if (!response.ok) throw new Error('footer failed to load');
 			return response.text();
 		})
 		.then(html => {
 			const placeholder = document.getElementById('footer');
 			placeholder.innerHTML = html;
 		})
-		.catch(error => console.error('Error loading navbar:', error));
+		.catch(error => console.error('Error loading footer:', error));
 });
+

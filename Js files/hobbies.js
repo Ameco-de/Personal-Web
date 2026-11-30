@@ -40,11 +40,7 @@ function GenerateChibi() {
 	const rand = Math.floor(Math.random() * Assets.length)
 	chibi.src = `Assets/chibis/${Assets[rand]}.png`;
 	chibi.className = "chibi";
-	
-	const w = 100;
-	const h = 100;
-	const vx = 0;
-	const vy = 0;
+
 	chibi.style.left = '0px';
 	chibi.style.top = '0px';
 

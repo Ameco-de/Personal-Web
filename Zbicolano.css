@@ -260,6 +260,7 @@ body{
 }
 
 .music_card {
+    user-select: none;
     display: flex;
     flex-direction: column;
     cursor: pointer;
@@ -270,6 +271,8 @@ body{
 }
 
 .music_card div {
+    
+    pointer-events: none;
     background-color: transparent;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -282,6 +285,8 @@ body{
 }
 
 .music img {
+    user-select: none;
+    pointer-events: none;
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -290,14 +295,20 @@ body{
 }
 
 .music_title{
+    user-select: none;
+    pointer-events: none;
     background-color: transparent;
     font-weight: 200;
 }
 
 .music_desc{
+    user-select: none;
+    pointer-events: none ;
     background-color: transparent;
     color:rgb(147, 147, 147);
 }
+
+
 .music img:hover{
     opacity: 0.5;
    
@@ -319,6 +330,7 @@ body{
     opacity: 1;
 }
 #music_play{
+    pointer-events: none;
     padding: 0;
     position: absolute;
     height: 70px;
@@ -343,7 +355,7 @@ body{
 }
 .game_card div{
     margin: 10px;
-    max-height: 200px;
+    max-height: 159px;
     overflow: hidden;
     border-radius: 10px;
 }
@@ -356,6 +368,7 @@ body{
 }
 
 .game_desc{
+
     position: absolute;
     top: 0;
     left: 0;
@@ -547,7 +560,7 @@ body{
 }
 
 .accounts a{
-    justify-content: center;
+   
     color:rgb(124, 124, 126);
     text-decoration: none;
     margin-right:30px;
@@ -648,7 +661,86 @@ body{
 }
 
 
+#music_preview{
+    left: 0;
+   
+    transform: translateY(0px);
+    align-items: center;
+    display: flex;
+    
 
+    border: 1px solid rgb(57, 59, 61);
+     background-color:rgb(39, 41, 44) ;
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    bottom: 0;
+    transition: transform 0.3s ease;
+}
+
+#music_preview #mpd{
+    font-size: 12px;
+    user-select: none;
+    pointer-events: none ;
+    background-color: transparent;
+    color:rgb(147, 147, 147);
+}
+
+#music_preview #music_title{
+    font-size: 15px;
+    color: white;
+}
+#music_preview .pause{
+    opacity: 0.5;
+    animation: none;
+    margin-right: 30px;
+    filter:invert();
+    background-color: transparent;
+    height: 40px;
+    width: 40px;
+    transition:opacity 0.3s ease;
+
+}
+#music_preview img{
+    
+    margin-left: 30px;
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    animation: spin 10s linear infinite;
+}
+
+#music_preview .pause:hover{
+    opacity: 1;
+}
+
+
+
+#music_preview div{
+    margin-left: 20px ;
+    background-color: transparent;
+    display: flex;
+    flex-grow: 1;
+
+    flex-direction: column;
+}
+
+#music_preview.exit_music{
+    transform: translateY(100px);
+}
+
+.credits{
+    background-color:rgb(23, 24, 26) ;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    width: 100%;
+    height: 100px;
+}
+.credits p{
+    font-size: 13px;
+    color:rgb(147, 147, 147);
+}
 @media (min-width:900px){
     main{
         margin-top:50px;
@@ -662,17 +754,37 @@ body{
     padding-left:20% ;
     }
 
+    .music {
+    
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+   
+}
+
     .accounts a{
         width: 400px;
     }
-
-
-
-
-
-    
-
-    
-    
+    #music_preview img{
+        margin-left: 22%;
+    }
+     #music_preview .pause{
+        margin-right: 22%;
+    }
 }
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+
+
+
+
+    
+
 

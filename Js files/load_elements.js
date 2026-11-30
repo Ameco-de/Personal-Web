@@ -45,3 +45,16 @@ document.addEventListener("DOMContentLoaded", () => {
 		})
 		.catch(error => console.error('Error loading navbar:', error));
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+	fetch('./Elements/footer.html')
+		.then(response => {
+			if (!response.ok) throw new Error('Navbar failed to load');
+			return response.text();
+		})
+		.then(html => {
+			const placeholder = document.getElementById('footer');
+			placeholder.innerHTML = html;
+		})
+		.catch(error => console.error('Error loading navbar:', error));
+});
